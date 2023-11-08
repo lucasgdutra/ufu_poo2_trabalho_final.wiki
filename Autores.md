@@ -1,0 +1,4 @@
+ - Guilherme Castilho Machado    - 12021BSI225
+ - Lucas Gabriel Dutra de Souza  - 12121BSI226
+ - Victor Ricarte Silva          - 12021BSI230
+ - Vitória Silva Cardoso         - 11921BSI217
